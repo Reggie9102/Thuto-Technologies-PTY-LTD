@@ -23,6 +23,7 @@
   --navy-950:#071523;--navy-900:#0A1F33;--navy-800:#0E2A43;--navy-700:#143A5C;
   --gold:#D9A441;--gold-soft:#E8C078;--cyan:#3FE0F0;--off:#F4F4F2;--ink:#0B1F33;
   --green:#4CAF50;--amber:#F0B429;--shop:#43A047;--res:#6FA8FF;--mind:#45C4B0;
+  --gold-soft:#E8C078;--red:#E5484D;
   --ease-out:cubic-bezier(.22,1,.36,1);--ease-in-out:cubic-bezier(.65,0,.35,1);
   --radius:14px;--maxw:1180px;--disp:'Space Grotesk',sans-serif;--body:'Inter',sans-serif;
 }
@@ -234,6 +235,86 @@ body.motion-paused .band svg,body.motion-paused .mtrack,body.motion-paused .ring
 .award img{width:240px;height:auto;border-radius:10px;border:1px solid rgba(217,164,65,.3)}
 .webinar .media-shot{margin:0;border:0;background:transparent}.webinar img{display:block;width:100%;height:auto;border-radius:12px}
 .govgrid .media-shot{margin:0}
+.tcard-main,.appcard-main{display:block;color:inherit}
+.govbadge{display:inline-flex;align-items:center;gap:6px;margin-top:16px;padding-top:12px;border-top:1px solid rgba(217,164,65,.22);color:var(--gold-soft);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;letter-spacing:.02em;line-height:1.4;transition:color .25s,border-color .25s}
+.govbadge:hover{color:var(--gold);border-color:rgba(217,164,65,.6)}
+.laola{margin-top:90px;padding-top:82px;border-top:1px solid rgba(217,164,65,.24);scroll-margin-top:96px}
+.laola-head{max-width:940px}
+.laola h2{font-size:clamp(38px,5.4vw,72px);max-width:17ch;margin-top:20px}
+.laola-pron{font-family:var(--disp);font-size:clamp(15px,2vw,19px);color:var(--gold-soft);letter-spacing:.02em;margin-top:18px}
+.laola-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.laola-pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(217,164,65,.34);background:rgba(217,164,65,.07);border-radius:999px;padding:8px 12px;color:var(--gold-soft);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;letter-spacing:.04em;line-height:1.4}
+.laola-pill::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px rgba(217,164,65,.7);flex:none}
+.gate-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:48px}
+.gate-card{position:relative;min-height:146px;border:1px solid rgba(63,224,240,.2);background:linear-gradient(150deg,rgba(20,58,92,.46),rgba(10,31,51,.76));border-radius:var(--radius);padding:22px;overflow:hidden}
+.gate-card::after{content:'';position:absolute;right:-24px;bottom:-30px;width:86px;height:86px;border:1px solid rgba(63,224,240,.14);transform:rotate(45deg)}
+.gate-card b{display:block;color:var(--cyan);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;letter-spacing:.18em;margin-bottom:16px}
+.gate-card h3{font-size:18px;line-height:1.18;color:var(--off)}
+.principle{margin-top:20px;border:1px solid rgba(217,164,65,.42);background:linear-gradient(90deg,rgba(217,164,65,.15),rgba(217,164,65,.03));border-radius:var(--radius);padding:20px 24px;font-family:var(--disp);font-size:clamp(18px,2.4vw,26px);color:var(--gold-soft);text-align:center}
+.demoBox{margin-top:46px;border:1px solid rgba(63,224,240,.28);background:rgba(7,21,35,.82);border-radius:20px;padding:30px;box-shadow:0 30px 80px rgba(0,0,0,.24)}
+.demo-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+.demo-head h3{font-size:25px;margin-bottom:8px}.demo-head p{color:rgba(244,244,242,.64);font-size:13px;max-width:62ch}
+.demo-id{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;letter-spacing:.08em;color:var(--cyan);border:1px solid rgba(63,224,240,.24);border-radius:999px;padding:8px 11px;white-space:nowrap}
+.locks{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.lock{border:1px solid rgba(76,175,80,.36);background:rgba(76,175,80,.08);color:#bce8c5;border-radius:999px;padding:10px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;cursor:pointer}
+.lock:hover{border-color:var(--green);background:rgba(76,175,80,.14)}
+.stage-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
+.stage{position:relative;border:1px solid rgba(244,244,242,.13);background:rgba(244,244,242,.025);border-radius:10px;padding:14px 12px;color:rgba(244,244,242,.42);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;transition:border-color .25s,background .25s,color .25s,box-shadow .25s}
+.stage::after{content:'';position:absolute;left:12px;right:12px;bottom:0;height:2px;background:transparent;transition:background .25s}
+.stage.active{border-color:var(--cyan);color:var(--cyan);background:rgba(63,224,240,.08);box-shadow:0 0 24px rgba(63,224,240,.09)}
+.stage.active::after{background:var(--cyan)}
+.stage.done{border-color:rgba(76,175,80,.44);color:#bce8c5;background:rgba(76,175,80,.06)}
+.stage.done::after{background:var(--green)}
+.request-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.request{min-height:64px;text-align:left;border:1px solid rgba(244,244,242,.15);background:rgba(10,31,51,.72);border-radius:10px;padding:14px 16px;color:rgba(244,244,242,.86);font-size:13px;line-height:1.45;cursor:pointer;transition:transform .25s,border-color .25s,background .25s}
+.request:hover:not(:disabled){transform:translateY(-2px);border-color:var(--gold);background:rgba(217,164,65,.07)}
+.request:disabled{opacity:.48;cursor:wait}
+.demo-output{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;margin-top:22px}
+.demo-log,.audit-mini{border:1px solid rgba(244,244,242,.12);border-radius:10px;background:var(--ink);padding:18px;min-height:210px}
+.demo-log{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;line-height:1.8;color:#9be7f4;white-space:pre-wrap;overflow-wrap:anywhere}
+.audit-mini{display:flex;flex-direction:column;justify-content:space-between;gap:16px;background:rgba(10,31,51,.66)}
+.verdict{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;min-width:118px;border:1px solid rgba(244,244,242,.24);border-radius:8px;padding:12px 16px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;letter-spacing:.16em;color:rgba(244,244,242,.66)}
+.verdict.pass{border-color:rgba(76,175,80,.62);color:#bce8c5;background:rgba(76,175,80,.09)}
+.verdict.masked{border-color:rgba(217,164,65,.62);color:var(--gold-soft);background:rgba(217,164,65,.09)}
+.verdict.blocked{border-color:rgba(229,72,77,.68);color:#ffb3b6;background:rgba(229,72,77,.1)}
+.audit-mini dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:11px;line-height:1.5}
+.audit-mini dt{color:rgba(244,244,242,.42);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em}
+.audit-mini dd{margin:0;color:rgba(244,244,242,.82);overflow-wrap:anywhere}
+.laola-toast{position:fixed;left:50%;bottom:24px;z-index:130;max-width:min(560px,calc(100vw - 32px));transform:translate(-50%,18px);opacity:0;pointer-events:none;border:1px solid rgba(217,164,65,.5);background:rgba(7,21,35,.97);color:var(--gold-soft);border-radius:999px;padding:13px 20px;font-size:12px;line-height:1.5;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.45);transition:opacity .25s,transform .25s}
+.laola-toast.show{opacity:1;transform:translate(-50%,0)}
+.infra-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:46px}
+.infra-card{border:1px solid rgba(244,244,242,.15);background:linear-gradient(155deg,rgba(20,58,92,.38),rgba(10,31,51,.74));border-radius:18px;padding:28px}
+.infra-card h3{font-size:24px;margin-bottom:8px}.infra-card>p{color:rgba(244,244,242,.64);font-size:13px}
+.gauge-layout{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin:26px 0 22px}
+.gauge{position:relative;width:172px;height:172px;flex:none}
+.gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
+.gauge .gauge-bg{fill:none;stroke:rgba(244,244,242,.1);stroke-width:8}
+.gauge .gauge-value{fill:none;stroke:var(--green);stroke-width:8;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:72;transition:stroke-dashoffset .6s var(--ease-out)}
+.gauge-copy{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.gauge-copy b{font-family:var(--disp);font-size:38px;line-height:1;color:#bce8c5}.gauge-copy span{display:block;margin-top:7px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:9px;letter-spacing:.16em;color:rgba(244,244,242,.5);text-transform:uppercase}
+.gauge-meta b{display:block;font-family:var(--disp);font-size:22px;color:var(--off)}.gauge-meta span{display:block;color:rgba(244,244,242,.55);font-size:12px;margin-top:4px}
+.load-switch{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.load-switch button{border:1px solid rgba(244,244,242,.16);background:transparent;border-radius:999px;padding:9px 12px;font-size:11px;cursor:pointer;color:rgba(244,244,242,.68)}.load-switch button[aria-pressed="true"]{border-color:var(--green);color:#bce8c5;background:rgba(76,175,80,.09)}
+.checklist{display:grid;gap:10px;margin-top:20px}.checklist li{position:relative;padding-left:24px;color:rgba(244,244,242,.74);font-size:13px;line-height:1.5}.checklist li::before{content:'✓';position:absolute;left:0;top:0;color:var(--green);font-weight:700}
+.rack{width:min(250px,100%);margin:24px auto 18px;filter:drop-shadow(0 18px 26px rgba(0,0,0,.35))}
+.audit-panel{margin-top:46px;border:1px solid rgba(217,164,65,.3);background:rgba(10,31,51,.66);border-radius:18px;padding:28px}
+.audit-panel h3{font-size:25px;margin-bottom:8px}.audit-panel>p{color:rgba(244,244,242,.62);font-size:13px;max-width:70ch}
+.audit-table{margin-top:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(244,244,242,.12);border:1px solid rgba(244,244,242,.12);border-radius:10px;overflow:hidden}
+.audit-cell{background:var(--navy-900);padding:16px;min-width:0}.audit-cell span{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,244,242,.4);margin-bottom:7px}.audit-cell b{display:block;font-size:12px;line-height:1.5;color:rgba(244,244,242,.86);overflow-wrap:anywhere}
+.price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.price-card{display:flex;flex-direction:column;border:1px solid rgba(244,244,242,.15);background:rgba(10,31,51,.62);border-radius:16px;padding:26px}
+.price-card.featured{border-color:rgba(217,164,65,.55);background:linear-gradient(155deg,rgba(217,164,65,.12),rgba(10,31,51,.74))}
+.price-card h3{font-size:21px;margin-bottom:12px}.price-card .price{font-family:var(--disp);font-size:34px;color:var(--gold-soft);line-height:1;margin-bottom:16px}.price-card p{color:rgba(244,244,242,.66);font-size:13px;margin-bottom:18px}.price-card ul{display:grid;gap:9px;margin-top:auto}.price-card li{color:rgba(244,244,242,.76);font-size:12.5px;padding-left:18px;position:relative}.price-card li::before{content:'—';position:absolute;left:0;color:var(--gold)}
+.laola-cta{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;margin-top:28px;border-top:1px solid rgba(217,164,65,.24);padding-top:26px}.laola-cta p{color:rgba(244,244,242,.68);font-size:14px;max-width:58ch}
+.laola-standalone{min-height:100svh;background:var(--navy-950);color:var(--off);font-family:var(--body);line-height:1.6;overflow-x:hidden}
+.laola-standalone .laola{margin-top:0;border-top:0;padding-top:128px}
+.laola-standalone .site-head{position:absolute;top:0;left:0;right:0;padding:20px 0;border-bottom:1px solid rgba(217,164,65,.18)}
+.laola-standalone .site-head .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.laola-standalone .site-head a{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft)}
+.laola-standalone footer{border-top:1px solid rgba(244,244,242,.1);padding:28px 0;color:rgba(244,244,242,.48);font-size:12px}
+@media(max-width:1080px){.gate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.demo-output,.infra-grid{grid-template-columns:1fr}.audit-table{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.laola{margin-top:70px;padding-top:60px}.demoBox,.infra-card,.audit-panel{padding:22px}.request-grid,.price-grid{grid-template-columns:1fr}.stage-track{grid-template-columns:repeat(2,minmax(0,1fr))}.gate-grid{gap:10px}.gate-card{min-height:128px;padding:18px}.laola-cta{align-items:flex-start}.laola-standalone .laola{padding-top:112px}}
+@media(max-width:480px){.gate-grid{grid-template-columns:1fr}.gate-card{min-height:0}.demo-head{display:block}.demo-id{display:inline-block;margin-top:14px}.gauge-layout{justify-content:center;text-align:center}.load-switch{justify-content:center}.audit-table{grid-template-columns:1fr}.laola-pill{font-size:9px}.govbadge{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.laola *{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 .mind-embed{margin-top:44px;border:1px solid rgba(69,196,176,.32);border-radius:18px;overflow:hidden;background:var(--off);box-shadow:0 30px 80px rgba(0,0,0,.28)}
 .mind-embed iframe{display:block;width:100%;min-height:960px;border:0;background:var(--off)}
 .mind-embed-note{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:18px;color:rgba(244,244,242,.65);font-size:13px}
@@ -420,11 +501,12 @@ footer{position:relative;overflow:hidden}
     <p class="kicker" data-reveal>02 · The Ecosystem</p>
     <h2 data-reveal>Core platforms, one spine.</h2>
     <div class="teaser">
-      <a class="tcard" style="--a:#3FE0F0" href="#/fundisa" data-reveal><span class="dot"></span><h3>Fundisa AI</h3><p>Teacher Studio + learner app. One platform, every grade.</p><em>Grades 1–12 + University</em></a>
-      <a class="tcard" style="--a:#F0B429" href="#/matric" data-reveal><span class="dot"></span><h3>MatricMate AI</h3><p>NSC exam readiness, past papers, adaptive study plans.</p><em>Grade 12 completion</em></a>
-      <a class="tcard" style="--a:#43A047" href="#/studentmart" data-reveal><span class="dot"></span><h3>StudentMart SA</h3><p>Devices, data bundles, study materials — ecosystem pricing.</p><em>Commerce &amp; settlement</em></a>
+      <article class="tcard" style="--a:#3FE0F0" data-reveal><a class="tcard-main" href="#/fundisa"><span class="dot"></span><h3>Fundisa AI Workspace</h3><p>Teacher Studio + learner app. One platform, every grade.</p><em>Grades 1–12 + University</em></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
+      <article class="tcard" style="--a:#1F9D55" data-reveal><a class="tcard-main" href="apps/frictionless-work/"><span class="dot"></span><h3>Frictionless Work</h3><p>Work and productivity workspace for public-sector and enterprise briefs.</p><em>Work &amp; productivity layer</em></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
+      <article class="tcard" style="--a:#F0B429" data-reveal><a class="tcard-main" href="#/matric"><span class="dot"></span><h3>MatricMate AI</h3><p>NSC exam readiness, past papers, adaptive study plans.</p><em>Grade 12 completion</em></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
+      <article class="tcard" style="--a:#43A047" data-reveal><a class="tcard-main" href="#/studentmart"><span class="dot"></span><h3>StudentMart SA</h3><p>Devices, data bundles, study materials — ecosystem pricing.</p><em>Commerce &amp; settlement</em></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
       <a class="tcard" style="--a:#6FA8FF" href="#/research" data-reveal><span class="dot"></span><h3>Research Studio</h3><p>Comprehensive support reports and publishable field evidence.</p><em>Evidence layer</em></a>
-      <a class="tcard" style="--a:#45C4B0" href="#/mind" data-reveal><span class="dot"></span><h3>Mental Health Central</h3><p>Screening, referral pathways, caregiver guidance.</p><em>Wellbeing layer</em></a>
+      <article class="tcard" style="--a:#45C4B0" data-reveal><a class="tcard-main" href="#/mind"><span class="dot"></span><h3>Mental Health Central</h3><p>Screening, referral pathways, caregiver guidance.</p><em>Wellbeing layer</em></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
     </div>
     <div class="ctarow" data-reveal><a class="btn btn-ghost" href="#/apps">Explore all ten apps</a><a class="btn btn-ghost" href="apps/">Open official app directory</a></div>
   </div>
@@ -581,7 +663,7 @@ footer{position:relative;overflow:hidden}
       <p class="kicker gold">Ethical Sovereign AI</p>
       <h1 class="page-title">Governance is the product.</h1>
       <p class="lede">Recognised at WAIC 2026 as the First Ethical Sovereign AI from South Africa, Fundisa.ai runs on three non-negotiable pillars — enforced on every plane of the ecosystem.</p>
-      <div class="ctarow"><a class="btn btn-gold magnetic" href="#/ecosystem">See the ecosystem spine</a></div>
+      <div class="ctarow"><a class="btn btn-gold magnetic" href="#/ecosystem">See the ecosystem spine</a><button class="btn btn-ghost" id="ttMeetLaola" type="button">Meet Laola, the engine ↓</button></div>
     </div>
     <figure class="media-shot" data-reveal><img src="governance-sovereign-ai.webp" alt="Sovereign AI governance visual linking data privacy, algorithmic fairness and ethical governance to a connected map of Africa" width="1664" height="928" loading="lazy" decoding="async"><figcaption>Data privacy · algorithmic fairness · ethical governance.</figcaption></figure>
   </div>
@@ -599,13 +681,118 @@ footer{position:relative;overflow:hidden}
       <h3>Ethical Governance</h3><p>Human-in-the-loop gates, separate money-lane audits, and an evidence return loop that publishes what it learns.</p>
     </div>
   </div>
+  <div class="band" aria-hidden="true"><svg viewBox="0 0 2400 140" preserveAspectRatio="none"><use href="#ttMotif"/><use href="#ttMotif" x="240"/><use href="#ttMotif" x="480"/><use href="#ttMotif" x="720"/><use href="#ttMotif" x="960"/><use href="#ttMotif" x="1200"/><use href="#ttMotif" x="1440"/><use href="#ttMotif" x="1680"/><use href="#ttMotif" x="1920"/><use href="#ttMotif" x="2160"/></svg></div>
+  <section class="laola" id="laola" aria-labelledby="laolaTitle">
+    <div class="wrap">
+      <header class="laola-head" data-reveal>
+        <p class="kicker gold">THUTO Core Runtime Engine · Governance as a Service</p>
+        <h2 id="laolaTitle">Laola makes THUTO Core run in real time.</h2>
+        <p class="laola-pron">/la·o·la/ · Setswana, verb — to govern, to direct, to hold the line</p>
+        <div class="laola-pills" aria-label="Laola guardrail status">
+          <span class="laola-pill">DEMO MODE · SYNTHETIC DATA ONLY</span>
+          <span class="laola-pill">MODEL-TRAINING: NO · ZERO RETENTION</span>
+          <span class="laola-pill">POPIA §71 · MEANINGFUL HUMAN OVERRIDE REQUIRED</span>
+        </div>
+      </header>
+      <div class="gate-grid" data-reveal>
+        <article class="gate-card"><b>GATE 01</b><h3>Validation Pipeline</h3></article>
+        <article class="gate-card"><b>GATE 02</b><h3>API Authentication</h3></article>
+        <article class="gate-card"><b>GATE 03</b><h3>Data Minimization &amp; Masking</h3></article>
+        <article class="gate-card"><b>GATE 04</b><h3>POPIA Rules Engine</h3></article>
+      </div>
+      <p class="principle" data-reveal>Governance before execution — not after the breach.</p>
+      <div class="demoBox" data-reveal>
+        <div class="demo-head">
+          <div><h3>Four-stage gate simulator</h3><p>Run a synthetic request through validation, authentication, masking and the POPIA rules engine. No learner or personal data is used.</p></div>
+          <span class="demo-id">LAO-2026-11-30-004812 · THUTO-CORE-v1</span>
+        </div>
+        <div class="locks" role="group" aria-label="Policy-locked compliance controls">
+          <button class="lock" type="button" aria-disabled="true">🔒 PII masking · ON</button>
+          <button class="lock" type="button" aria-disabled="true">🔒 Consent enforcement · ON</button>
+          <button class="lock" type="button" aria-disabled="true">🔒 SA residency · ON</button>
+        </div>
+        <div class="stage-track" aria-label="Gate stages">
+          <div class="stage" data-stage="0">01 · Validation</div>
+          <div class="stage" data-stage="1">02 · Auth</div>
+          <div class="stage" data-stage="2">03 · Masking</div>
+          <div class="stage" data-stage="3">04 · POPIA</div>
+        </div>
+        <div class="request-grid" role="group" aria-label="Synthetic test requests">
+          <button class="request" type="button" data-request="fundisa">📘 06 Fundisa AI · CAPS Grade 10 Maths + HoD override</button>
+          <button class="request" type="button" data-request="frictionless">🏛️ 07 Frictionless Work · Municipal tender &amp; transport brief</button>
+          <button class="request" type="button" data-request="school">🏫 School SGB Policy · Learner class list &amp; marks (POPIA §35)</button>
+          <button class="request" type="button" data-request="export">🌍 Cross-border export · unverified consent</button>
+        </div>
+        <div class="demo-output">
+          <div class="demo-log" id="laolaLog" role="log" aria-live="polite" aria-label="Laola gate log">LAOLA demo ready · synthetic data only
+Select a test request to inspect the four governance gates.</div>
+          <div class="audit-mini">
+            <output class="verdict" id="laolaVerdict" aria-live="polite">READY</output>
+            <dl>
+              <dt>Request</dt><dd id="laolaRunRequest">CSR-2026-004812</dd>
+              <dt>Engine</dt><dd>THUTO-CORE-v1</dd>
+              <dt>Override</dt><dd id="laolaOverride">Human review available</dd>
+              <dt>Retention</dt><dd>Zero · synthetic demo</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <div class="infra-grid">
+        <article class="infra-card" data-reveal>
+          <h3>Energy Management &amp; Green Computing</h3>
+          <p>Design targets for right-sized, measurable compute. Values below are illustrative demo telemetry.</p>
+          <div class="gauge-layout">
+            <div class="gauge" role="img" aria-label="Design power usage effectiveness 1.28" id="laolaGauge">
+              <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="gauge-bg" cx="60" cy="60" r="50"/><circle class="gauge-value" id="laolaGaugeRing" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="100" stroke-dashoffset="36"/></svg>
+              <div class="gauge-copy"><b id="laolaPue">1.28</b><span>Design PUE</span></div>
+            </div>
+            <div class="gauge-meta"><b id="laolaPower">142W / rack</b><span id="laolaLoadLabel">1x Single Prompt</span><div class="load-switch" role="group" aria-label="Illustrative compute load"><button type="button" data-load="single" aria-pressed="true">1x Single Prompt</button><button type="button" data-load="swarm" aria-pressed="false">5x Agentic Swarm</button></div></div>
+          </div>
+          <ul class="checklist"><li>Right-size compute to the actual workload.</li><li>Batch and cache deterministic outputs.</li><li>Schedule non-urgent jobs away from peak demand.</li><li>Report PUE and energy per completed request.</li></ul>
+        </article>
+        <article class="infra-card" data-reveal>
+          <h3>Data Center Security &amp; Hardware Assurance</h3>
+          <p>Target isolation controls for sovereign hosting, subject to deployment-specific assurance.</p>
+          <svg class="rack" viewBox="0 0 250 230" fill="none" aria-label="Server rack with trusted execution environment and hardware security module">
+            <rect x="52" y="12" width="146" height="206" rx="12" stroke="#3FE0F0" stroke-width="2"/>
+            <rect x="66" y="30" width="118" height="34" rx="5" fill="#0E2A43" stroke="rgba(63,224,240,.45)"/>
+            <rect x="66" y="76" width="118" height="34" rx="5" fill="#0E2A43" stroke="rgba(63,224,240,.45)"/>
+            <rect x="66" y="122" width="118" height="34" rx="5" fill="#0E2A43" stroke="rgba(217,164,65,.55)"/>
+            <rect x="66" y="168" width="118" height="34" rx="5" fill="#0E2A43" stroke="rgba(76,175,80,.55)"/>
+            <circle cx="80" cy="47" r="4" fill="#4CAF50"/><circle cx="80" cy="93" r="4" fill="#4CAF50"/><circle cx="80" cy="139" r="4" fill="#D9A441"/><circle cx="80" cy="185" r="4" fill="#4CAF50"/>
+            <path d="M96 47h70M96 93h70M96 139h70M96 185h70" stroke="rgba(244,244,242,.22)" stroke-width="3"/>
+            <text x="125" y="52" text-anchor="middle" fill="#9BE7F4" font-family="ui-monospace,monospace" font-size="11">TEE</text>
+            <text x="125" y="144" text-anchor="middle" fill="#E8C078" font-family="ui-monospace,monospace" font-size="11">HSM</text>
+            <text x="125" y="226" text-anchor="middle" fill="rgba(244,244,242,.5)" font-family="ui-monospace,monospace" font-size="9" letter-spacing="2">SA SOVEREIGN RACK</text>
+          </svg>
+          <ul class="checklist"><li>Trusted Execution Environment isolation.</li><li>Hardware Security Module key custody.</li><li>Dedicated SA-region racks and failover.</li><li>No cross-border model training or retention.</li></ul>
+        </article>
+      </div>
+      <div class="audit-panel" data-reveal>
+        <h3>Audit artefact inspector</h3>
+        <p>Every demo decision emits a reviewable request record. This sample shows the live audit identity and the most recent gate outcome.</p>
+        <div class="audit-table">
+          <div class="audit-cell"><span>Audit ID</span><b>LAO-2026-11-30-004812</b></div>
+          <div class="audit-cell"><span>Runtime</span><b>THUTO-CORE-v1</b></div>
+          <div class="audit-cell"><span>Emitting request</span><b id="laolaAuditRequest">CSR-2026-004812</b></div>
+          <div class="audit-cell"><span>Decision</span><b id="laolaAuditDecision">AWAITING REQUEST</b></div>
+        </div>
+      </div>
+      <div class="price-grid" data-reveal>
+        <article class="price-card"><h3>Sandbox</h3><div class="price">R0</div><p>Evaluate the governance pattern with synthetic requests.</p><ul><li>Four-gate simulator</li><li>Sample audit artefacts</li><li>No production data</li></ul></article>
+        <article class="price-card featured"><h3>District / Enterprise</h3><div class="price">Scoped</div><p>Plan a governed deployment around your data and approval flows.</p><ul><li>Policy configuration workshop</li><li>Integration and assurance review</li><li>Human-override design</li></ul></article>
+        <article class="price-card"><h3>Sovereign</h3><div class="price">Dedicated</div><p>Define a sovereign runtime with deployment-specific controls.</p><ul><li>Dedicated hosting options</li><li>Hardware assurance scope</li><li>Procurement and legal review</li></ul></article>
+      </div>
+      <div class="laola-cta" data-reveal><p>Need a governed runtime for your district, enterprise or public-service workflow?</p><div class="ctarow" style="margin-top:0"><a class="btn btn-ghost" href="apps/laola-gaas/" target="_blank" rel="noopener">Open standalone GaaS page</a><a class="btn btn-gold" href="mailto:hello@thutotech.co.za?subject=Laola%20enterprise%20access">Request enterprise access</a></div></div>
+    </div>
+  </section>
 </section>
 
 <section class="page" data-page="apps" id="pgApps">
   <div class="wrap">
     <p class="kicker" data-reveal>Official App Directory</p>
-    <h1 class="page-title" data-reveal>Ten apps. One ecosystem.</h1>
-    <p class="lede" data-reveal>Open the deployed workspaces that connect teaching, learning, research, community and learner support across South Africa.</p>
+    <h1 class="page-title" data-reveal>Ten apps. One governed ecosystem.</h1>
+    <p class="lede" data-reveal>Open the ten-app directory and the live Mental Health Central workspace, connected by one governance layer.</p>
     <div class="ctarow" data-reveal><a class="btn btn-gold" href="apps/">Browse official directory</a><a class="btn btn-ghost" href="mailto:hello@thutotech.co.za?subject=ThutoTech%20app%20enquiry">Ask about an app</a></div>
     <div class="appgrid" data-reveal>
       <a class="appcard" href="apps/CampusLift/"><span class="anum">01</span><h3>CampusLift</h3><p>Campus workspace</p><span class="aopen">Open app</span></a>
@@ -613,11 +800,12 @@ footer{position:relative;overflow:hidden}
       <a class="appcard" href="apps/Thuto-AI-Academy/"><span class="anum">03</span><h3>Thuto AI Academy</h3><p>AI learning academy</p><span class="aopen">Open app</span></a>
       <a class="appcard" href="apps/Thuto-Research-Studio/"><span class="anum">04</span><h3>Thuto Research Studio</h3><p>Research and evidence workspace</p><span class="aopen">Open app</span></a>
       <a class="appcard" href="apps/Township-Community/"><span class="anum">05</span><h3>Township Community</h3><p>Community workspace</p><span class="aopen">Open app</span></a>
-      <a class="appcard" href="apps/fundisa-ai-workspace/"><span class="anum">06</span><h3>Fundisa AI Workspace</h3><p>Teaching and learning workspace</p><span class="aopen">Open app</span></a>
-      <a class="appcard" href="apps/frictionless-work/"><span class="anum">07</span><h3>Frictionless Work</h3><p>Work and productivity workspace</p><span class="aopen">Open app</span></a>
+      <article class="appcard"><a class="appcard-main" href="apps/fundisa-ai-workspace/"><span class="anum">06</span><h3>Fundisa AI Workspace</h3><p>Teaching and learning workspace</p><span class="aopen">Open app</span></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
+      <article class="appcard"><a class="appcard-main" href="apps/frictionless-work/"><span class="anum">07</span><h3>Frictionless Work</h3><p>Work and productivity workspace</p><span class="aopen">Open app</span></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
       <a class="appcard" href="apps/legal-platform/"><span class="anum">08</span><h3>Thuto Legal</h3><p>Legal workspace</p><span class="aopen">Open app</span></a>
-      <a class="appcard" href="apps/matricmate-ai/"><span class="anum">09</span><h3>MatricMate AI</h3><p>Grade 12 exam readiness</p><span class="aopen">Open app</span></a>
-      <a class="appcard" href="apps/studentmart-port/"><span class="anum">10</span><h3>StudentMart</h3><p>Learner commerce</p><span class="aopen">Open app</span></a>
+      <article class="appcard"><a class="appcard-main" href="apps/matricmate-ai/"><span class="anum">09</span><h3>MatricMate AI</h3><p>Grade 12 exam readiness</p><span class="aopen">Open app</span></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
+      <article class="appcard"><a class="appcard-main" href="apps/studentmart-port/"><span class="anum">10</span><h3>StudentMart SA</h3><p>Learner commerce</p><span class="aopen">Open app</span></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
+      <article class="appcard"><a class="appcard-main" href="apps/mental-health-central/"><span class="anum">LIVE</span><h3>Mental Health Central</h3><p>Embedded wellbeing workspace</p><span class="aopen">Open app</span></a><a class="govbadge" href="#/governance" data-laola-link>Governed by THUTO Core · Laola →</a></article>
     </div>
   </div>
 </section>
@@ -689,10 +877,11 @@ footer{position:relative;overflow:hidden}
   </div>
   <div class="wrap fbot">
     <span>© 2026 Thuto Technology · a REGGIE EXPRESS (Pty) Ltd company</span>
-    <span>FUNDISA.AI (Pty) Ltd [2026/442896/07] · CTO Mpho Makhuvha · PhD-backed founder</span>
-    <span>THUTOTECH name reservation no. 9460648725 · valid to 17 Dec 2026</span>
+    <span>Provenance: VERIFIED · SELF-REPORTED · MODELLED · INTENDED | Content &amp; curriculum: Reggie Express (Pty) Ltd (Reg 2024/698680/07) · Platform codebase: Fundisa.ai (Pty) Ltd (Reg 2026/442896/07) · POPIA Governed</span>
   </div>
 </footer>
+
+<div class="laola-toast" id="laolaToast" role="status" aria-live="polite">Policy-locked: the compliance rules engine overrides preference.</div>
 
 <script>
 (function(){
@@ -706,8 +895,8 @@ footer{position:relative;overflow:hidden}
   var motionPaused=false;
 
   try{
-    var titles={home:'ThutoTech — Bridging Education & Innovation',fundisa:'Fundisa AI — One Platform, Every Grade',matric:'MatricMate AI — NSC Exam Readiness',studentmart:'StudentMart SA — Learner Commerce',research:'Thuto Research Studio — Comprehensive Support Reports',mind:'Mental Health Central — Wellbeing App',governance:'ThutoTech — Ethical Sovereign AI Governance',apps:'ThutoTech Apps — Official App Directory',ecosystem:'ThutoTech Ecosystem & Brand System'};
-    var descriptions={home:'ThutoTech connects ten education and innovation apps through teacher-steered, CAPS-aligned, POPIA-compliant, offline-first AI for South Africa.',fundisa:'Fundisa AI combines a Teacher Studio, learner app, multilingual generation and offline-first sync for Grades 1–12 and university.',matric:'MatricMate AI offers past-paper practice, adaptive study plans and weekly NSC readiness scoring.',studentmart:'StudentMart SA curates devices, data bundles and CAPS-aligned study materials at ecosystem pricing.',research:'Thuto Research Studio turns assessment data into comprehensive, teacher-steered support reports and field evidence.',mind:'Use Mental Health Central for private mood check-ins, wellness tracking, breathing tools, Thandi support and trusted helplines.',governance:'ThutoTech governance covers data privacy, algorithmic fairness and ethical human-in-the-loop AI.',apps:'Open the ten deployed apps in the official ThutoTech directory, spanning teaching, learning, research, community and learner support.',ecosystem:'Explore the core ThutoTech platforms, ten-app directory, shared governance and brand system.'};
+    var titles={home:'ThutoTech — Bridging Education & Innovation',fundisa:'Fundisa AI — One Platform, Every Grade',matric:'MatricMate AI — NSC Exam Readiness',studentmart:'StudentMart SA — Learner Commerce',research:'Thuto Research Studio — Comprehensive Support Reports',mind:'Mental Health Central — Wellbeing App',governance:'ThutoTech — THUTO Core & Laola Governance-as-a-Service',apps:'ThutoTech Apps — Official App Directory',ecosystem:'ThutoTech Ecosystem & Brand System'};
+    var descriptions={home:'ThutoTech connects ten education and innovation apps through teacher-steered, CAPS-aligned, POPIA-compliant, offline-first AI for South Africa.',fundisa:'Fundisa AI combines a Teacher Studio, learner app, multilingual generation and offline-first sync for Grades 1–12 and university.',matric:'MatricMate AI offers past-paper practice, adaptive study plans and weekly NSC readiness scoring.',studentmart:'StudentMart SA curates devices, data bundles and CAPS-aligned study materials at ecosystem pricing.',research:'Thuto Research Studio turns assessment data into comprehensive, teacher-steered support reports and field evidence.',mind:'Use Mental Health Central for private mood check-ins, wellness tracking, breathing tools, Thandi support and trusted helplines.',governance:'Explore THUTO Core and Laola Governance-as-a-Service: four real-time gates, synthetic policy simulations, sovereign infrastructure controls and auditable human override.',apps:'Open the ten deployed apps in the official ThutoTech directory, spanning teaching, learning, research, community and learner support.',ecosystem:'Explore the core ThutoTech platforms, ten-app directory, shared governance and brand system.'};
     var pages=document.querySelectorAll('section.page');
     var navLinks=document.querySelectorAll('[data-nav]');
     var metaDescription=document.querySelector('meta[name="description"]');
@@ -803,6 +992,98 @@ footer{position:relative;overflow:hidden}
     desktopQuery.addEventListener('change',syncEngineMode);
     syncEngineMode();
 
+    var laolaToast=document.getElementById('laolaToast');
+    var laolaToastTimer;
+    function showLaolaToast(){if(!laolaToast)return;laolaToast.classList.add('show');clearTimeout(laolaToastTimer);laolaToastTimer=setTimeout(function(){laolaToast.classList.remove('show')},2800)}
+    document.querySelectorAll('.lock').forEach(function(button){button.addEventListener('click',showLaolaToast)});
+
+    var laolaVerdict=document.getElementById('laolaVerdict');
+    var laolaLog=document.getElementById('laolaLog');
+    var laolaStages=Array.from(document.querySelectorAll('.stage'));
+    var laolaRequests=document.querySelectorAll('[data-request]');
+    var laolaRunRequest=document.getElementById('laolaRunRequest');
+    var laolaOverride=document.getElementById('laolaOverride');
+    var laolaAuditRequest=document.getElementById('laolaAuditRequest');
+    var laolaAuditDecision=document.getElementById('laolaAuditDecision');
+    var laolaCounter=4811;
+    var laolaRunning=false;
+    var laolaData={
+      fundisa:{verdict:'MASKED',tone:'masked',ms:48,override:'POPIA §71 HoD override queued',lines:['FundisaMath deterministic engine [DEPLOYED]','14 synthetic fields tokenised','consent module BUILT_NOT_ENABLED · SA legal review pending','POPIA §71 HoD override queued','t_init→t_enf 48ms']},
+      frictionless:{verdict:'PASS',tone:'pass',ms:39,override:'Human review available',lines:['public transport & tender feed [PROVENANCE: VERIFIED]','0 PII fields · commercial IP firewall active','SA-SAMS / LURITS sync: WITHDRAWN','t_init→t_enf 39ms']},
+      school:{verdict:'BLOCKED',tone:'blocked',ms:12,override:'Blocked before execution',lines:['Child personal information detected under POPIA §35 (FAIR SA 8-Rule School Policy) — strip names, IDs & marks before processing']},
+      export:{verdict:'BLOCKED',tone:'blocked',ms:16,override:'SA residency enforced',lines:['cross-border transfer basis under legal review · SA residency enforced']}
+    };
+    function laolaTime(){return new Date().toISOString()}
+    function runLaolaRequest(key){
+      if(laolaRunning)return;
+      var data=laolaData[key];
+      if(!data)return;
+      laolaRunning=true;
+      var requestId='CSR-2026-'+String(++laolaCounter).padStart(6,'0');
+      var started=performance.now();
+      var logLines=['t_init '+laolaTime()+' · '+requestId,'runtime THUTO-CORE-v1 · synthetic data only'];
+      laolaLog.textContent=logLines.join('\n');
+      laolaVerdict.textContent='EVALUATING';
+      laolaVerdict.className='verdict';
+      laolaRunRequest.textContent=requestId;
+      laolaOverride.textContent='Evaluation in progress';
+      laolaAuditRequest.textContent=requestId;
+      laolaAuditDecision.textContent='EVALUATING';
+      laolaStages.forEach(function(stage){stage.classList.remove('active','done')});
+      laolaRequests.forEach(function(button){button.disabled=true});
+      var stageIndex=0;
+      function nextStage(){
+        if(stageIndex<laolaStages.length){
+          laolaStages[stageIndex].classList.add('active');
+          if(stageIndex===1)logLines.push('t_recv '+laolaTime()+' · request authenticated');
+          else logLines.push('gate '+(stageIndex+1)+' · '+laolaStages[stageIndex].textContent.trim());
+          laolaLog.textContent=logLines.join('\n');
+          setTimeout(function(){
+            laolaStages[stageIndex].classList.remove('active');
+            laolaStages[stageIndex].classList.add('done');
+            stageIndex++;
+            nextStage();
+          },reduced?40:430);
+          return;
+        }
+        var elapsed=Math.max(data.ms,Math.round(performance.now()-started));
+        logLines.push('t_enf '+laolaTime()+' · decision '+data.verdict);
+        data.lines.forEach(function(line){logLines.push(line)});
+        logLines.push('audit LAO-2026-11-30-004812 · emitted '+requestId);
+        laolaLog.textContent=logLines.join('\n');
+        laolaVerdict.textContent=data.verdict;
+        laolaVerdict.className='verdict '+data.tone;
+        laolaOverride.textContent=data.override;
+        laolaAuditDecision.textContent=data.verdict+' · '+elapsed+'ms';
+        laolaRequests.forEach(function(button){button.disabled=false});
+        laolaRunning=false;
+      }
+      nextStage();
+    }
+    laolaRequests.forEach(function(button){button.addEventListener('click',function(){runLaolaRequest(button.getAttribute('data-request'))})});
+
+    var laolaLoadData={single:{pue:'1.28',power:'142W / rack',label:'1x Single Prompt',offset:36},swarm:{pue:'1.34',power:'310W capped',label:'5x Agentic Swarm',offset:30}};
+    document.querySelectorAll('[data-load]').forEach(function(button){button.addEventListener('click',function(){
+      var load=laolaLoadData[button.getAttribute('data-load')];
+      document.getElementById('laolaPue').textContent=load.pue;
+      document.getElementById('laolaPower').textContent=load.power;
+      document.getElementById('laolaLoadLabel').textContent=load.label;
+      document.getElementById('laolaGaugeRing').setAttribute('stroke-dashoffset',load.offset);
+      document.getElementById('laolaGauge').setAttribute('aria-label','Design power usage effectiveness '+load.pue);
+      document.querySelectorAll('[data-load]').forEach(function(item){item.setAttribute('aria-pressed',item===button?'true':'false')});
+    })});
+
+    function scrollToLaola(){requestAnimationFrame(function(){var section=document.getElementById('laola');if(!section)return;section.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});var heading=document.getElementById('laolaTitle');if(heading){heading.setAttribute('tabindex','-1');heading.focus({preventScroll:true})}})}
+    var laolaPending=false;
+    var meetLaola=document.getElementById('ttMeetLaola');
+    if(meetLaola)meetLaola.addEventListener('click',scrollToLaola);
+    document.querySelectorAll('[data-laola-link]').forEach(function(link){link.addEventListener('click',function(event){
+      event.preventDefault();
+      if(location.hash==='#/governance'){scrollToLaola();return}
+      laolaPending=true;
+      location.hash='#/governance';
+    })});
+
     var mindFrame=document.getElementById('ttMindFrame');
     var mindFrameObserver;
     function fitMindFrame(){
@@ -842,9 +1123,10 @@ footer{position:relative;overflow:hidden}
       requestAnimationFrame(function(){if(moveFocus){var heading=document.querySelector('section.page.on h1');if(heading){heading.setAttribute('tabindex','-1');heading.focus({preventScroll:true})}}});
     }
     function routeFromHash(moveFocus){var hash=location.hash;if(!hash.startsWith('#/'))return;showRoute(hash.slice(2),moveFocus)}
-    addEventListener('hashchange',function(){routeFromHash(true)});
-    document.querySelectorAll('a[href^="#/"]').forEach(function(a){a.addEventListener('click',function(){if(location.hash===a.getAttribute('href'))showRoute(a.getAttribute('href').slice(2),true)})});
+    addEventListener('hashchange',function(){routeFromHash(true);if(laolaPending){laolaPending=false;scrollToLaola()}});
+    document.querySelectorAll('a[href^="#/"]').forEach(function(a){a.addEventListener('click',function(event){if(event.defaultPrevented||a.hasAttribute('data-laola-link'))return;if(location.hash===a.getAttribute('href'))showRoute(a.getAttribute('href').slice(2),true)})});
     routeFromHash(false);
+    if(new URLSearchParams(location.search).get('focus')==='laola')setTimeout(scrollToLaola,0);
   }catch(error){
     console.error('ThutoTech initialization failed:',error);
     root.classList.remove('js');
